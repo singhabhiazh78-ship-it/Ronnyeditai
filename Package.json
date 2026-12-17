@@ -1,0 +1,8 @@
+{
+  "name": "ronny-edit-ai",
+  "version": "0.1.0",
+  "dependencies": {
+    "lucide-react": "latest"
+  }
+}
+
