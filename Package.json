@@ -1,8 +1,17 @@
-{
-  "name": "ronny-edit-ai",
-  "version": "0.1.0",
-  "dependencies": {
-    "lucide-react": "latest"
-  }
-}
 
+
+​{
+"name": "ronnyeditai",
+"version": "0.1.0",
+"private": true,
+"scripts": {
+"dev": "next dev",
+"build": "next build",
+"start": "next start"
+},
+"dependencies": {
+"next": "latest",
+"react": "latest",
+"react-dom": "latest"
+}
+}
