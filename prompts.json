@@ -1,0 +1,44 @@
+[
+  {
+    "id": "p1",
+    "title": "Golden Hour Editorial Portrait",
+    "category": "Portraits",
+    "badge": "85mm f/1.4",
+    "prompt": "Transform into a warm golden hour editorial portrait, 85mm f/1.4 lens, soft rim light, natural skin texture, shallow depth of field, Kodak Portra 400 color grading, subtle film grain, 8k photorealistic."
+  },
+  {
+    "id": "p2",
+    "title": "Neon Rain Tokyo Street",
+    "category": "Cyberpunk",
+    "badge": "Neon Noir",
+    "prompt": "Restyle background into a rain-slicked Tokyo alley at midnight, vibrant magenta and cyan neon reflections, volumetric mist, anamorphic lens flare, moody high-contrast cyberpunk aesthetic."
+  },
+  {
+    "id": "p3",
+    "title": "Anamorphic Film Still",
+    "category": "Cinematic",
+    "badge": "35mm Cinema",
+    "prompt": "Grade as a 35mm widescreen cinematic movie still, teal and orange color palette, dramatic chiaroscuro lighting, soft atmospheric haze, subtle halation on highlights, crisp subject focus."
+  },
+  {
+    "id": "p4",
+    "title": "Luxury Studio Product Shot",
+    "category": "Product",
+    "badge": "Commercial",
+    "prompt": "Place subject on a matte black obsidian pedestal with dramatic overhead softbox lighting, crisp specular edge highlights, minimal architectural shadows, commercial advertising photography."
+  },
+  {
+    "id": "p5",
+    "title": "Magazine Skin & Lighting Retouch",
+    "category": "Retouch",
+    "badge": "Pro Grade",
+    "prompt": "High-end beauty retouch preserving natural pores and micro-texture, balanced studio key light, clean catchlights in eyes, removed stray hairs and background distractions, neutral color balance."
+  },
+  {
+    "id": "p6",
+    "title": "Moody Monochrome Studio",
+    "category": "Portraits",
+    "badge": "Ilford HP5",
+    "prompt": "Convert to fine-art black and white studio portrait, deep rich blacks, silver gelatin contrast curve, single Rembrandt directional light source, timeless editorial look."
+  }
+]
